@@ -3,72 +3,66 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ទាក់ទងមកយើង - ShopEase</title>
+<title>My Store</title>
 <style>
     *{
         box-sizing: border-box;
     }
-    body{
-        padding: 0;
-        margin: 0;
-        font-family: 'Segoe UI', Arial, sans-serif;
-    }
+body{
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
 
-    /* Navbar */
-    .navbar{
-        background-color: #1a1a2e;
-        height: 70px;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.15);
-    }
-    .nav-container{
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        width: 100%;
-        max-width: 1300px;
-        height: 100%;
-        margin: 0 auto;
-        padding: 0 30px;
-    }
-    .nav-logo h1{
-        color: #ffffff;
-        font-size: 24px;
-        font-weight: 700;
-        letter-spacing: 1px;
-        margin: 0;
-    }
-    .nav-menu ul{
-        display: flex;
-        gap: 25px;
-        list-style-type: none;
-        margin: 0;
-        padding: 0;
-    }
-    .nav-menu ul li a{
-        text-decoration: none;
-        color: #ffffff;
-        font-size: 15px;
-        font-weight: 500;
-        transition: color 0.3s;
-    }
-    .nav-menu ul li a:hover{
-        color: #ff6b35;
-    }
-    .nav-menu ul li a.active{
-        color: #ff6b35;
-        border-bottom: 2px solid #ff6b35;
-        padding-bottom: 4px;
-    }
-    .nav-icons{
-        display: flex;
-        align-items: center;
-        gap: 20px;
-    }
-    .nav-icons .icon{
-        text-decoration: none;
-        font-size: 20px;
-        position: relative;
-    }
+.navbar{
+    background-color: #1d1d85;
+    height: 70px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.nav-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    max-width: 1300px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+.nav-logo h1{
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav-menu ul{
+    display: flex;
+    gap: 25px;
+    list-style-type: none;
+}
+
+.nav-menu ul li a{
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-menu ul li a:hover{
+    color: #ff6b35;
+}
+.login-button{
+    width: 80px;
+    height: 40px;
+    border-radius: 20px;
+}
+.login-button:hover{
+    background-color: blue;
+}
     .cart-count{
         position: absolute;
         top: -8px;
@@ -275,7 +269,11 @@
         font-size: 13px;
         color: #999;
     }
-
+    .map iframe{
+        width: 1200px;
+        height: 300px;
+        border-radius: 30px;
+    }
     /* Responsive */
     @media (max-width: 768px) {
         .nav-container{
@@ -287,6 +285,9 @@
             gap: 15px;
         }
     }
+    .info-icon img{
+        width: 30px;
+    }
 </style>
 </head>
 <body>
@@ -295,21 +296,17 @@
 <nav class="navbar">
   <div class="nav-container">
     <div class="nav-logo">
-      <h1>ShopEase</h1>
+      <h1>My store</h1>
     </div>
     <div class="nav-menu">
       <ul>
         <li><a href="./index.html">Home</a></li>
         <li><a href="./product.html">Product</a></li>
         <li><a href="./about.html">About</a></li>
-        <li><a href="#" class="active">Contact</a></li>
+        <li><a href="./contact.html">Contact</a></li>
       </ul>
     </div>
-    <div class="nav-icons">
-      <a href="#" class="icon">🔍</a>
-      <a href="#" class="icon">👤</a>
-      <a href="#" class="icon cart">🛒 <span class="cart-count">3</span></a>
-    </div>
+    <button  class="login-button">Login</button>
   </div>
 </nav>
 
@@ -328,26 +325,33 @@
       <p class="info-desc">សូមទាក់ទងមកយើងតាមរយៈវិធីណាមួយខាងក្រោម ក្រុមការងាររបស់យើងនឹងឆ្លើយតបទៅអ្នកក្នុងរយៈពេលឆាប់ៗ</p>
 
       <div class="info-item">
-        <div class="info-icon">📍</div>
-        <div><h4>អាសយដ្ឋាន</h4><p>ផ្លូវ 271, សង្កាត់ទួលទំពូង, ភ្នំពេញ</p></div>
+        <div class="info-icon">
+            <img src="https://cdn-icons-png.flaticon.com/128/12635/12635069.png" alt="">
+        </div>
+        <div><h4>អាសយដ្ឋាន</h4><p>ជាប់សាលាស្រុកកំចាយមារ, ផ្លូវជាតិលេខ៨,ព្រៃវែង</p></div>
       </div>
       <div class="info-item">
-        <div class="info-icon">📞</div>
-        <div><h4>ទូរស័ព្ទ</h4><p>012 345 678</p></div>
+        <div class="info-icon">
+            <img src="https://cdn-icons-png.flaticon.com/128/455/455705.png" alt="">
+        </div>
+        <div><h4>ទូរស័ព្ទ</h4><p>071 475 4620</p></div>
       </div>
       <div class="info-item">
-        <div class="info-icon">✉️</div>
-        <div><h4>អ៊ីមែល</h4><p>support@shopease.com</p></div>
+        <div class="info-icon">
+            <img src="https://cdn-icons-png.flaticon.com/128/542/542689.png" alt="">
+        </div>
+        <div><h4>អ៊ីមែល</h4><p>panhamazerit@gmail.com</p></div>
       </div>
       <div class="info-item">
-        <div class="info-icon">🕒</div>
+        <div class="info-icon">
+            <img src="https://cdn-icons-png.flaticon.com/128/3240/3240587.png" alt="">
+        </div>
         <div><h4>ម៉ោងធ្វើការ</h4><p>ចន្ទ - សៅរ៍ 8:00 AM - 6:00 PM</p></div>
       </div>
 
       <div class="social-links">
-        <a href="#">Facebook</a>
-        <a href="#">Telegram</a>
-        <a href="#">Instagram</a>
+        <a href="https://web.facebook.com/profile.php?id=61551483040255" target="_blank">Facebook</a>
+        <a href="https://t.me/Nha_zzy4" target="_blank">Telegram</a>
       </div>
     </div>
 
@@ -379,7 +383,11 @@
 
 <!-- Map -->
 <section class="map-section">
-  <div class="map-placeholder">🗺️ ផែនទីទីតាំងហាង</div>
+  <div class="map-placeholder">
+    <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d676.7030542439833!2d105.66277741765589!3d11.57624293258814!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310b870053f4fd57%3A0x551fabad175f1263!2sChamreun%20Auto%20Car!5e1!3m2!1skm!2skh!4v1784113784390!5m2!1skm!2skh" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+  </div>
 </section>
 
 <!-- Footer -->
@@ -391,18 +399,17 @@
     </div>
     <div class="footer-col">
       <h4>តំណភ្ជាប់</h4>
-      <a href="#">អំពីយើង</a>
-      <a href="#">ទាក់ទង</a>
-      <a href="#">គោលការណ៍</a>
+      <a href="./about.html">អំពីយើង</a>
+      <a href="./contact.html">ទាក់ទង</a>
+      <a href="./product.html">ផលិផល</a>
     </div>
     <div class="footer-col">
       <h4>តាមដានយើង</h4>
-      <a href="#">Facebook</a>
-      <a href="#">Instagram</a>
-      <a href="#">Telegram</a>
+        <a href="https://web.facebook.com/profile.php?id=61551483040255" target="_blank">Facebook</a>
+        <a href="https://t.me/Nha_zzy4" target="_blank">Telegram</a>
     </div>
   </div>
-  <p class="footer-bottom">© 2026 ShopEase. All rights reserved.</p>
+  <p class="footer-bottom">© 2026 PanhaRin. All rights reserved.</p>
 </footer>
 
 </body>

@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shop</title>
+    <title>My store</title>
+    <link rel="stylesheet" href="./style.css">
     <style>
         /* About Hero */
 .about-hero{
@@ -207,7 +208,7 @@ body{
 }
 
 .navbar{
-    background-color: #1a1a2e;
+    background-color: #1d1d85;
     height: 70px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.15);
 }
@@ -279,7 +280,7 @@ body{
         <li><a href="./index.html">Home</a></li>
         <li><a href="./product.html">Product</a></li>
         <li><a href="./about.html">About</a></li>
-        <li><a href="#">Contact</a></li>
+        <li><a href="./contact.html">Contact</a></li>
       </ul>
     </div>
     <button  class="login-button">Login</button>
@@ -299,7 +300,9 @@ body{
       <p>ShopEase ត្រូវបានបង្កើតឡើងក្នុងគោលបំណងផ្តល់ជូននូវបទពិសោធន៍ទិញឥវ៉ាន់អនឡាញដ៏ងាយស្រួល និងអាចទុកចិត្តបាន។ ចាប់តាំងពីការចាប់ផ្តើម យើងបានប្តេជ្ញាផ្តល់ជូនផលិតផលដែលមានគុណភាពខ្ពស់ក្នុងតម្លៃសមរម្យ ដល់អតិថិជននៅទូទាំងប្រទេស។</p>
       <p>ក្រុមការងាររបស់យើងធ្វើការយ៉ាងខិតខំ ដើម្បីធានាថារាល់ការកម្ម៉ង់ទំនិញ ត្រូវបានដឹកជញ្ជូនទាន់ពេលវេលា និងមានគុណភាពល្អបំផុត។</p>
     </div>
-    <div class="story-img">🏪</div>
+    <div class="story-img">
+        <img src="https://cdn-icons-png.flaticon.com/128/1747/1747039.png" alt="">
+    </div>
   </div>
 </section>
 
@@ -328,17 +331,23 @@ body{
   <h3 class="section-title">តម្លៃស្នូលរបស់យើង</h3>
   <div class="values-grid">
     <div class="value-card">
-      <div class="value-icon">🎯</div>
+      <div class="value-icon">
+        <img src="https://cdn-icons-png.flaticon.com/128/1534/1534216.png" alt="">
+      </div>
       <h4>គុណភាព</h4>
       <p>យើងជ្រើសរើសផលិតផលដែលមានគុណភាពខ្ពស់បំផុតសម្រាប់អតិថិជន</p>
     </div>
     <div class="value-card">
-      <div class="value-icon">🤝</div>
+      <div class="value-icon">
+        <img src="https://cdn-icons-png.flaticon.com/128/17781/17781160.png" alt="">
+      </div>
       <h4>ភាពជឿទុកចិត្ត</h4>
       <p>តម្លាភាព និងភាពស្មោះត្រង់គឺជាមូលដ្ឋានគ្រឹះនៃការធ្វើអាជីវកម្មរបស់យើង</p>
     </div>
     <div class="value-card">
-      <div class="value-icon">🚀</div>
+      <div class="value-icon">
+        <img src="https://cdn-icons-png.flaticon.com/128/17865/17865314.png" alt="">
+      </div>
       <h4>ភាពរហ័ស</h4>
       <p>ដឹកជញ្ជូនលឿន និងសេវាកម្មអតិថិជនឆាប់រហ័សគ្រប់ពេលវេលា</p>
     </div>
@@ -350,18 +359,22 @@ body{
   <h3 class="section-title">ក្រុមការងាររបស់យើង</h3>
   <div class="team-grid">
     <div class="team-card">
-      <div class="team-avatar">👨‍💼</div>
-      <h4>សុខា វិចិត្រ</h4>
+      <div class="team-avatar">
+        <img src="https://cdn-icons-png.flaticon.com/128/3048/3048122.png" alt="">
+      </div>
+      <h4>រិន បញ្ញា</h4>
       <p>នាយកប្រតិបត្តិ</p>
     </div>
     <div class="team-card">
-      <div class="team-avatar">👩‍💼</div>
-      <h4>ចាន់ សុភា</h4>
+      <div class="team-avatar"><img src="https://cdn-icons-png.flaticon.com/128/3048/3048122.png" alt=""></div>
+      <h4>រិន​​ បញ្ញា</h4>
       <p>នាយកទីផ្សារ</p>
     </div>
     <div class="team-card">
-      <div class="team-avatar">👨‍💻</div>
-      <h4>រតនា ដារា</h4>
+      <div class="team-avatar">
+        <img src="https://cdn-icons-png.flaticon.com/128/3048/3048122.png" alt="">
+      </div>
+      <h4>រិន បញ្ញា</h4>
       <p>នាយកបច្ចេកវិទ្យា</p>
     </div>
   </div>
@@ -370,7 +383,28 @@ body{
 <!-- CTA -->
 <section class="about-cta">
   <h3>ត្រៀមខ្លួនរួចរាល់ដើម្បីទិញឥវ៉ាន់ជាមួយយើងហើយឬនៅ?</h3>
-  <button class="cta-btn">ចាប់ផ្តើមទិញឥឡូវនេះ</button>
+  <button class="cta-btn"><a href="./product.html">ចាប់ផ្តើមទិញឥឡូវនេះ</a></button>
 </section>
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h4>ShopEase</h4>
+      <p>ហាងទំនិញអនឡាញដែលអ្នកទុកចិត្តបំផុត</p>
+    </div>
+    <div class="footer-col">
+      <h4>តំណភ្ជាប់</h4>
+      <a href="./about.html">អំពីយើង</a>
+      <a href="./contact.html">ទាក់ទង</a>
+      <a href="./product.html">ផលិផល</a>
+    </div>
+    <div class="footer-col">
+      <h4>តាមដានយើង</h4>
+        <a href="https://web.facebook.com/profile.php?id=61551483040255" target="_blank">Facebook</a>
+        <a href="https://t.me/Nha_zzy4" target="_blank">Telegram</a>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 PanhaRin. All rights reserved.</p>
+</footer>
 </body>
 </html>
